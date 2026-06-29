@@ -45,14 +45,14 @@ The Chart comes with a set of color palettes that are automatically applied to a
 
 [Documentation](https://help.syncfusion.com/windowsforms/chart/overview?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples)
 
-[View Demos](https://github.com/syncfusion/winforms-demos?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples)
+[View Demos](https://github.com/syncfusion/winforms-demos/tree/master/chart?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples)
 
 [Community Forums](https://www.syncfusion.com/forums/windowsforms)
 
 [Suggest a feature or report a bug](https://www.syncfusion.com/feedback/winforms)
 
 ## About Syncfusion WinForms UI Controls
-Syncfusion's [WinForms UI Controls](https://www.syncfusion.com/winforms-ui-controls?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples) library is the only suite that you will ever need to build an application since it contains over 130 high-performance, lightweight, modular, and responsive UI Controls in a single package. In addition to Chart, we provide popular WinForms Controls such as [DataGrid](https://www.syncfusion.com/winforms-ui-controls/datagrid?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples), [Scheduler](https://www.syncfusion.com/winforms-ui-controls/scheduler?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples), [Diagram](https://www.syncfusion.com/winforms-ui-controls/diagram?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples), and [Syntax editor](https://www.syncfusion.com/winforms-ui-controls/syntax-editor?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples).
+Syncfusion's [WinForms UI Controls](https://www.syncfusion.com/winforms-ui-controls?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples) library is the only suite that you will ever need to build an application since it contains over 130 high-performance, lightweight, modular, and responsive UI Controls in a single package. In addition to Chart, we provide popular WinForms Controls such as [DataGrid](https://www.syncfusion.com/winforms-ui-controls/datagrid?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples), [Chart](https://www.syncfusion.com/winforms-ui-controls/chart?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples), [Pivot Grid](https://www.syncfusion.com/winforms-ui-controls/pivot-grid?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples), and [AI AssitView](https://www.syncfusion.com/winforms-ui-controls/ai-assistview?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples).
 
 ## About Syncfusion
 Founded in 2001 and headquartered in Research Triangle Park, N.C., Syncfusion has more than 38,000 customers and more than 1 million users, including large financial institutions, Fortune 500 companies, and global IT consultancies.
