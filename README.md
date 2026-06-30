@@ -10,7 +10,7 @@ The [WinForms Chart](https://www.syncfusion.com/winforms-ui-controls/chart?utm_s
 The WinForms Chart control includes a comprehensive set of more than 30 [chart types](https://www.syncfusion.com/winforms-ui-controls/chart/types?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples) for all your business needs. Each one is highly and easily configurable with built-in support for creating stunning visual effects. 
 
 ### Chart real-time data
-The Chart control can efficiently handle [real-time](https://www.syncfusion.com/kb/9344/how-to-create-a-real-time-chart-in-wf?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples) data as illustrated in the following screenshots. Updates are optimized to be smooth and flicker-free.
+The Chart control can efficiently handle [real-time](https://support.syncfusion.com/kb/article/8266/how-to-create-a-real-time-chart-in-wf?utm_source=github&utm_medium=listing&utm_campaign=winforms-chart-github-samples) data as illustrated in the following screenshots. Updates are optimized to be smooth and flicker-free.
 
 ### Template support
 Save time by persisting the appearance of a chart created at design time or runtime as a template. Apply the saved style to a new chart by loading the template.
